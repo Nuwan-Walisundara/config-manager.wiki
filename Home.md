@@ -1,6 +1,6 @@
 Solution Architecture
 
-
+![](https://github.com/Nuwan-Walisundara/config-manager/blob/master/docs/CS5242-proj2Solution.png)
 
 
 
